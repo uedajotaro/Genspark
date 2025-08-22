@@ -1,0 +1,29 @@
+🎮 Super Mario Game Server started on port 8000
+📁 Serving files from: /home/user/webapp
+🌐 Access the game at http://localhost:8000
+10.12.35.236 - "GET / HTTP/1.1" 200 -
+10.12.35.236 - "GET /js/game.js HTTP/1.1" 200 -
+10.12.35.236 - "GET /assets/sprites/tiles.png HTTP/1.1" 200 -
+10.12.35.236 - "GET /assets/sprites/items.png HTTP/1.1" 200 -
+10.12.35.236 - "GET /assets/sprites/mario.png HTTP/1.1" 200 -
+10.12.35.236 - "GET /assets/sprites/enemies.png HTTP/1.1" 200 -
+10.12.35.236 - code 404, message File not found
+10.12.35.236 - "GET /favicon.ico HTTP/1.1" 404 -
+🎮 Super Mario Game Server started on port 8000
+📁 Serving files from: /home/user/webapp
+🌐 Access the game at http://localhost:8000
+10.12.35.236 - "GET / HTTP/1.1" 304 -
+10.12.35.236 - "GET /js/game.js HTTP/1.1" 200 -
+10.12.35.236 - "GET /assets/sprites/enemies.png HTTP/1.1" 304 -
+10.12.35.236 - "GET /assets/sprites/mario.png HTTP/1.1" 304 -
+10.12.35.236 - "GET /assets/sprites/items.png HTTP/1.1" 304 -
+10.12.35.236 - "GET /assets/sprites/tiles.png HTTP/1.1" 304 -
+🎮 Super Mario Game Server started on port 8000
+📁 Serving files from: /home/user/webapp
+🌐 Access the game at http://localhost:8000
+10.12.35.236 - "GET / HTTP/1.1" 304 -
+10.12.35.236 - "GET /js/game.js HTTP/1.1" 200 -
+10.12.35.236 - "GET /assets/sprites/tiles.png HTTP/1.1" 304 -
+10.12.35.236 - "GET /assets/sprites/enemies.png HTTP/1.1" 304 -
+10.12.35.236 - "GET /assets/sprites/mario.png HTTP/1.1" 304 -
+10.12.35.236 - "GET /assets/sprites/items.png HTTP/1.1" 304 -

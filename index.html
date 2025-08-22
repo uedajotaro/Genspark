@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mario - Phaser Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #5C94FC 0%, #5C94FC 70%, #8ED0FC 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Courier New', monospace;
+        }
+        
+        #game-container {
+            border: 4px solid #333;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            background: #000;
+        }
+        
+        .game-info {
+            background: #000;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+            font-size: 18px;
+            display: flex;
+            justify-content: space-around;
+        }
+        
+        .game-info div {
+            flex: 1;
+        }
+        
+        .controls {
+            background: rgba(0, 0, 0, 0.8);
+            color: #fff;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 10px;
+            text-align: center;
+            max-width: 800px;
+        }
+        
+        .controls h3 {
+            margin-bottom: 10px;
+            color: #FFD700;
+        }
+        
+        .controls p {
+            margin: 5px 0;
+        }
+        
+        .controls .key {
+            display: inline-block;
+            background: #333;
+            padding: 3px 8px;
+            border-radius: 3px;
+            margin: 0 3px;
+            border: 1px solid #666;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div class="game-info">
+            <div>SCORE: <span id="score">0</span></div>
+            <div>COINS: <span id="coins">0</span></div>
+            <div>LIVES: <span id="lives">3</span></div>
+            <div>LEVEL: <span id="level">1</span></div>
+            <div>TIME: <span id="time">300</span></div>
+        </div>
+        <div id="game-container"></div>
+        <div class="controls">
+            <h3>🎮 Game Controls</h3>
+            <p>
+                <span class="key">←</span> <span class="key">→</span> Move Left/Right |
+                <span class="key">↑</span> or <span class="key">SPACE</span> Jump |
+                <span class="key">SHIFT</span> Run |
+                <span class="key">R</span> Restart Level
+            </p>
+            <p style="margin-top: 10px; color: #FFD700;">
+                🏁 Collect all coins and reach the flag to win! 🏁
+            </p>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.70.0/dist/phaser.min.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>

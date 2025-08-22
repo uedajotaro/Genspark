@@ -1,0 +1,14 @@
+2025-08-22 14:46:33,425 INFO RPC interface 'supervisor' initialized
+2025-08-22 14:46:33,425 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2025-08-22 14:46:33,431 INFO daemonizing the supervisord process
+2025-08-22 14:46:33,433 INFO supervisord started with pid 1325
+2025-08-22 14:46:34,442 INFO spawned: 'mario-game-server' with pid 1327
+2025-08-22 14:46:35,655 INFO success: mario-game-server entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-22 14:53:14,396 INFO waiting for mario-game-server to stop
+2025-08-22 14:53:14,399 WARN stopped: mario-game-server (terminated by SIGTERM)
+2025-08-22 14:53:14,409 INFO spawned: 'mario-game-server' with pid 1984
+2025-08-22 14:53:15,525 INFO success: mario-game-server entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-22 15:05:46,583 INFO waiting for mario-game-server to stop
+2025-08-22 15:05:46,586 WARN stopped: mario-game-server (terminated by SIGTERM)
+2025-08-22 15:05:46,594 INFO spawned: 'mario-game-server' with pid 2900
+2025-08-22 15:05:47,718 INFO success: mario-game-server entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
